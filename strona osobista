@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alicja Bednarska - Strona osobista</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f0f2f5;
+            color: #333;
+        }
+        header {
+            background: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            margin: 5px 0 0;
+            font-size: 1.2em;
+        }
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #4CAF50;
+            margin-bottom: 10px;
+        }
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+        .buttons {
+            margin-top: 15px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            margin-right: 10px;
+            margin-top: 10px;
+            background: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #45a049;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #eee;
+            margin-top: 30px;
+        }
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2em;
+            }
+            header p {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Alicja Bednarska</h1>
+    <p>Uczennica Technikum nr 3 w Zielonej Górze – profil gastronomiczny</p>
+</header>
+
+<main>
+    <section>
+        <h2>O mnie</h2>
+        <p>Jestem zmotywowaną uczennicą Technikum nr 3 w Zielonej Górze na profilu gastronomicznym. Szukam pierwszej pracy, aby zdobyć doświadczenie i rozwijać swoje umiejętności. Chętnie uczę się nowych rzeczy i pracuję w zespole.</p>
+    </section>
+
+    <section>
+        <h2>Umiejętności</h2>
+        <ul>
+            <li>Język angielski – średniozaawansowany</li>
+            <li>Praca w zespole</li>
+            <li>Punktualność i sumienność</li>
+            <li>Otwartość na nowe wyzwania</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Kontakt</h2>
+        <p>Email: <a href="mailto:thatnotala@gmail.com">thatnotala@gmail.com</a></p>
+        <p>Telefon: 730 736 684</p>
+        <div class="buttons">
+            <!-- Przycisk otwierający PDF w nowej karcie -->
+            <a class="btn" href="CV_Alicja_Bednarska.pdf" target="_blank">Pobierz CV</a>
+            <a class="btn" href="https://www.instagram.com/twoj_instagram" target="_blank">Instagram</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    &copy; 2025 Alicja Bednarska
+</footer>
+
+</body>
+</html>
